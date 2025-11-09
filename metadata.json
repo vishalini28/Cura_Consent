@@ -1,0 +1,5 @@
+{
+  "name": "CuraConsent: AI Prescription Assistant",
+  "description": "An AI-powered app to simplify and verify medical prescriptions. Upload a prescription to extract text, get a summary, and see medication details cross-referenced with the Drug Bank database.",
+  "requestFramePermissions": []
+}
